@@ -1,0 +1,30 @@
+.skillCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  text-align: center;
+}
+
+.iconWrapper {
+  width: 3.35rem;
+  height: 3.35rem;
+  border-radius: 0.75rem;
+  background-color: var(--background-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.skillImage {
+  width: 2rem;
+  height: 2rem;
+  object-fit: contain;
+}
+
+.skillName {
+  font-size: 0.98rem;
+  color: var(--text-secondary);
+  font-weight: 500;
+}

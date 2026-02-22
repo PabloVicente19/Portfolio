@@ -1,0 +1,68 @@
+@font-face {
+  font-family: "Inter";
+  src: url("./assets/fonts/Inter-VariableFont_opsz,wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: inherit;
+  list-style: none;
+  text-decoration: none;
+}
+
+:root {
+  font-family: "Inter", system-ui, sans-serif;
+  font-weight: 400;
+
+  --background: #f8fafc;
+  --background-secondary: #f3f6f9;
+  --card: #ffffff;
+  --bg: #f1f5f9;
+  --primary: hsl(221 83% 53%);
+  --accent: hsl(142 71% 45%);
+  --underline: #e9effc;
+  --border: hsl(214 32% 91%);
+  --hover: hsl(221 83% 53% / 0.8);
+  --text-primary: hsl(222 47% 11%);
+  --text-secondary: hsl(215 16% 34%);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background-color: var(--background);
+  color: var(--text-primary);
+}
+#root {
+  width: min(100% - 2rem, 1200px);
+  margin-inline: auto;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  gap: 2.2rem;
+  padding-bottom: 2rem;
+}
+
+button,
+p,
+input,
+a,
+span,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Inter", system-ui, sans-serif !important;
+}

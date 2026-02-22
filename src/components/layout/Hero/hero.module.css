@@ -1,0 +1,80 @@
+.hero {
+  max-width: 760px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: calc(100vh - 70px);
+  text-align: center;
+  gap: 1rem;
+}
+
+.title {
+  font-size: clamp(2rem, 6vw, 3.2rem);
+}
+.title .highlight {
+  color: var(--primary);
+}
+
+.subtitle {
+  font-size: clamp(1.1rem, 3vw, 1.5rem);
+  color: var(--text-primary);
+  font-weight: 600;
+}
+.description {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  max-width: 65ch;
+  line-height: 1.7;
+  font-weight: 500;
+  text-align: center;
+}
+.buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+.button {
+  background-color: var(--primary);
+  color: var(--background);
+  border: none;
+  padding: 0.8rem 1.5rem;
+  font-size: 0.9rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  gap: 1rem;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.button:focus-visible {
+  outline: 2px solid var(--hover);
+  outline-offset: 3px;
+}
+
+.button:first-child:hover {
+  background-color: var(--hover);
+  transition: background-color 0.3s ease;
+}
+
+.button:last-child {
+  background-color: var(--background);
+  outline: 1px solid var(--border);
+  color: var(--text-primary);
+}
+.button:last-child:hover {
+  background-color: var(--accent);
+  color: var(--background);
+  transition: background-color 0.3s ease;
+}
+
+@media (min-width: 640px) {
+  .buttons {
+    flex-direction: row;
+  }
+}
